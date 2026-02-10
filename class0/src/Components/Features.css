@@ -1,0 +1,12 @@
+.features {
+  display: flex;
+  gap: 20px;
+  padding: 40px 60px;
+}
+
+.card {
+  background: #f3f3f3;
+  padding: 30px;
+  border-radius: 20px;
+  flex: 1;
+}
